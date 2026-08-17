@@ -37,7 +37,7 @@ APP_DATA = Path(os.environ.get("LOCALAPPDATA", Path.home())) / "Email Lead Sorte
 DOMAIN_CACHE_PATH = APP_DATA / "domain_cache.json"
 EXTRACT = tldextract.TLDExtract(suffix_list_urls=())
 WEB_TIMEOUT_SECONDS = 3.5
-MAX_WORKERS = 12
+MAX_WORKERS = 16
 CACHE_DAYS = 30
 MAX_VISIBLE_LEADS = 5_000
 
@@ -295,7 +295,7 @@ class EmailLeadSorter(tk.Tk):
         self.pause_event = threading.Event()
         self.stop_event = threading.Event()
         self.output_dir = DEFAULT_OUTPUT
-        self.context_var = tk.BooleanVar(value=True)
+        self.context_var = tk.BooleanVar(value=False)
         self.path_var = tk.StringVar(value="No CSV selected")
         self.output_var = tk.StringVar(value=str(self.output_dir))
         self.progress_var = tk.DoubleVar(value=0)

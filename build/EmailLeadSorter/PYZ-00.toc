@@ -1,4 +1,4 @@
-('C:\\Users\\brent\\Downloads\\EmailLeadSorter\\build\\EmailLeadSorter\\PYZ-00.pyz',
+('C:\\Users\\brent\\Downloads\\EmailLeadCountrySorterV2\\build\\EmailLeadSorter\\PYZ-00.pyz',
  [('__future__',
    'C:\\Users\\brent\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\__future__.py',
    'PYMODULE'),
